@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Production Sitemap: automatically populated at build time when VITE_SITE_URL is set
+# (or set to https://<your-custom-domain>/sitemap.xml once your custom domain is live).

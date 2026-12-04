@@ -1,0 +1,136 @@
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-main: #111315;
+  --bg-secondary: #181b1f;
+  --bg-elevated: #202429;
+  --bg-card: #1c2024;
+
+  --text-primary: #f2f3f4;
+  --text-secondary: #a6adb5;
+  --text-muted: #78818b;
+
+  --border-color: #30363d;
+  --border-subtle: rgba(196, 204, 212, 0.14);
+  --border-strong: #30363d;
+
+  --accent-primary: #c4ccd4;
+  --accent-secondary: #8f9aa5;
+  --interactive-hover: #e2e7ec;
+
+  --btn-primary-bg: #f2f3f4;
+  --btn-primary-text: #111315;
+  --btn-ghost-bg: rgba(28, 32, 36, 0.72);
+  --surface-subtle: rgba(242, 243, 244, 0.035);
+  --nav-bg: rgba(17, 19, 21, 0.68);
+  --nav-bg-scrolled: rgba(17, 19, 21, 0.92);
+  --drawer-bg: rgba(17, 19, 21, 0.97);
+  --hero-scrim-solid: #111315;
+  --hero-scrim-96: rgba(17, 19, 21, 0.96);
+  --hero-scrim-76: rgba(17, 19, 21, 0.76);
+  --hero-scrim-18: rgba(17, 19, 21, 0.18);
+  --hero-scrim-top: rgba(17, 19, 21, 0.78);
+  --hero-scrim-top-mid: rgba(17, 19, 21, 0.36);
+  --timeline-glow: rgba(196, 204, 212, 0.16);
+  --shadow-soft: 0 12px 28px rgba(0, 0, 0, 0.28);
+
+  --font-display: 'Georgia', 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --container-max: 1220px;
+  --nav-height: 70px;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg-main: #f4f5f6;
+  --bg-secondary: #eaedf0;
+  --bg-elevated: #ffffff;
+  --bg-card: #ffffff;
+
+  --text-primary: #171a1e;
+  --text-secondary: #515a64;
+  --text-muted: #737d87;
+
+  --border-color: #d9dee3;
+  --border-subtle: #d9dee3;
+  --border-strong: #bfc7cf;
+
+  --accent-primary: #414b56;
+  --accent-secondary: #66727e;
+  --interactive-hover: #252c33;
+
+  --btn-primary-bg: #171a1e;
+  --btn-primary-text: #f4f5f6;
+  --btn-ghost-bg: rgba(255, 255, 255, 0.82);
+  --surface-subtle: rgba(23, 26, 30, 0.035);
+  --nav-bg: rgba(244, 245, 246, 0.82);
+  --nav-bg-scrolled: rgba(244, 245, 246, 0.94);
+  --drawer-bg: rgba(244, 245, 246, 0.98);
+  --hero-scrim-solid: #f4f5f6;
+  --hero-scrim-96: rgba(244, 245, 246, 0.97);
+  --hero-scrim-76: rgba(244, 245, 246, 0.82);
+  --hero-scrim-18: rgba(244, 245, 246, 0.22);
+  --hero-scrim-top: rgba(244, 245, 246, 0.82);
+  --hero-scrim-top-mid: rgba(244, 245, 246, 0.34);
+  --timeline-glow: rgba(65, 75, 86, 0.14);
+  --shadow-soft: 0 10px 26px rgba(23, 26, 30, 0.07);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+body,
+#root {
+  min-height: 100%;
+  width: 100%;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  overflow-x: clip;
+  transition: background-color 220ms ease, color 220ms ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body,
+  #root {
+    transition: none;
+  }
+}

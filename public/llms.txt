@@ -1,0 +1,69 @@
+# Rushikesh Ashruba Narke — Software Developer Portfolio
+
+> Personal developer portfolio of Rushikesh Ashruba Narke, B.E. Computer Engineering undergraduate at Nutan Maharashtra Institute of Engineering and Technology (NMIET, 2024–2028), building full-stack systems, applied AI tools, and interactive web applications.
+
+## Background & Education
+
+- **Name:** Rushikesh Ashruba Narke
+- **Degree:** B.E. Computer Engineering (2024–2028)
+- **Institution:** Nutan Maharashtra Institute of Engineering and Technology (NMIET)
+- **Community Role:** Microsoft Ambassador (Student Developer Community)
+
+## Core Routes
+
+- `/` — Portfolio overview & interactive 3D developer living room studio
+- `/about` — Engineering mindset, personal story, and core highlights
+- `/projects` — Interactive 3D single-shelf Project Library (10 volumes)
+- `/skills` — Engineering Systems Blueprint across 6 technical capability modules
+- `/experience` — Microsoft Ambassador leadership, 15+ hackathon engineering record, and B.E. education
+- `/achievements` — The Achievement Vault (15+ hackathon participations and 4 verified finalist selections)
+- `/certifications` — The Credential Wall (8 verified coursework entries across AI/ML, Generative AI, Java, Python, Web, and DBMS)
+- `/contact` — The Connection Desk interactive 3D laptop contact interface
+
+## Technical Skills (Blueprint Modules)
+
+1. **Programming Languages:** Python, Java, JavaScript, TypeScript, SQL, HTML, CSS
+2. **AI & Machine Learning:** XGBoost, SHAP, PyTorch, Model Evaluation, Predictive Modeling, Supervised Learning
+3. **Computer Vision & Robotics:** YOLO, OpenCV, CARLA, Object Detection, ROS (Foundational)
+4. **AI Speech & Dialogue Systems:** Speech-to-Text (Gnani Prisma ASR), Multilingual Transcription, Structured Information Extraction
+5. **Full-Stack Engineering:** React, Vite, Tailwind CSS, Node.js, Express, FastAPI, Spring Boot, REST APIs, PostgreSQL, MySQL, MongoDB, Supabase
+6. **Core CS & Engineering Tools:** Data Structures & Algorithms, OOP, DBMS, JWT, RBAC, API Integration, Git, GitHub, Docker, VS Code, Vercel
+
+## Project Library (10 Volumes)
+
+### Verified Builds with Workspace Specifications
+- **PHANTOM-X** (`/projects/phantom-x`) — AI-powered agentic real-time Dynamic Application Security Testing (DAST) platform with behavioral digital twin modeling and multi-agent probing (React, TypeScript, Vite, Python, FastAPI, PostgreSQL, SQLite, Celery, Redis, Playwright, HTTPX, OWASP ZAP).
+- **AutoValue** (`/projects/autovalue`) — Machine-learning used-car valuation and market intelligence platform pairing XGBoost regression with explicit prediction uncertainty bounds and SHAP feature explanations.
+- **SunoSahi** (`/projects/sunosahi`) — Multilingual communication intelligence platform turning clinical dialogue into speaker-separated transcripts via Gnani Prisma ASR and clinician-signed plain-language explanations (React, TypeScript, Node.js, Express, Gnani Prisma ASR).
+- **NEXUS** (`/projects/nexus`) — Investigation intelligence frontend for interactive entity relationship exploration and network analysis over a synthetic investigative corpus.
+- **SmartStadium AI** (`/projects/smartstadium-ai`) — Venue crowd movement, Dijkstra crowd-aware emergency egress routing, gate queue prediction, and Firestore alert simulation.
+
+### Collaborative & Pending Source Catalog Volumes
+- **SkillConnect** (`/projects/skillconnect`) — Collaborative hackathon project connecting youth strengths and skills with career paths (co-developed with Madhura Gawade, Utkarsha Belure, and Pranav Salunke).
+- **ReliefLink** (`/projects/relieflink`), **MediSphere** (`/projects/medisphere`), **HeartSight** (`/projects/heartsight`), **Cosmic Explorer** (`/projects/cosmic-explorer`) — Cataloged volumes awaiting repository documentation in this workspace; no unverified technical details are claimed.
+
+## Achievements & Leadership
+
+- **15+ Hackathon Participations (2024–2026)**
+- **KPIT Sparkle 2026 Finalist** — National Engineering & Mobility Innovation Challenge
+- **Hack4Access 2025 Finalist** — Accessibility-Focused Software Hackathon
+- **LaserHacks 2025 Finalist** — Competitive Builder Hackathon
+- **E-Tech Hacks 2025 Finalist** — Emerging Technology Hackathon
+- **Microsoft Ambassador** — Campus community advocacy across cloud, AI, and collaborative hackathon preparation
+
+## Verified Coursework & Credentials
+
+- IBM SkillsBuild — Machine Learning with Python
+- Google Cloud — Introduction to Generative AI
+- L&T Education — Java
+- CodeSignal — HTML, CSS and JavaScript
+- HackerRank — Python
+- HackerRank — JavaScript
+- TCS iON — Career Edge: Young Professional
+- Udemy — Database Management System
+
+## Contact & Public Profiles
+
+- **Email:** rushikesh.narke@nmiet.edu.in
+- **GitHub:** https://github.com/Rushikesh743-maker
+- **LinkedIn:** https://linkedin.com/in/rushikesh-narke-2404bb32a/
