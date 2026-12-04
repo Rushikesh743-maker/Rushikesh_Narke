@@ -91,6 +91,24 @@ export function CertificationsSection({
       if (event.key === 'Escape') {
         event.preventDefault();
         closeLightbox();
+        return;
+      }
+
+      if (event.key !== 'Tab') return;
+      const dialog = document.querySelector('.cred-lightbox');
+      if (!dialog) return;
+      const focusable = dialog.querySelectorAll<HTMLElement>(
+        'button, a[href], [tabindex]:not([tabindex="-1"])',
+      );
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
       }
     };
 

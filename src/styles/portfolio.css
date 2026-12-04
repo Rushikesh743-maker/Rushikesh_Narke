@@ -3442,6 +3442,53 @@
   color: var(--cred-ink-subtle);
 }
 
+.cred-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cred-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 11px;
+  border-radius: 2px;
+  border: 1px solid var(--cred-border);
+  background: transparent;
+  color: var(--cred-ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    border-color 180ms ease,
+    color 180ms ease,
+    background-color 180ms ease;
+}
+
+.cred-filter-btn__count {
+  color: var(--cred-ink-subtle);
+}
+
+.cred-filter-btn:hover,
+.cred-filter-btn:focus-visible {
+  border-color: var(--cred-border-strong);
+  color: var(--cred-ink-strong);
+  outline: none;
+}
+
+.cred-filter-btn.is-active {
+  border-color: var(--cred-accent-warm);
+  color: var(--cred-ink-strong);
+  background: rgba(212, 176, 120, 0.08);
+}
+
+.cred-filter-btn.is-active .cred-filter-btn__count {
+  color: var(--cred-accent-warm);
+}
+
 /* Strict 4 × 3 Desktop Gallery Wall Matrix (12 frames) */
 .cred-wall {
   display: grid;
@@ -3829,6 +3876,7 @@
   border: 1px solid rgba(216, 224, 232, 0.22);
   box-shadow: 0 36px 90px rgba(0, 0, 0, 0.78);
   color: #f2f4f7;
+  overflow: auto;
 }
 
 .cred-lightbox__header {
@@ -3863,7 +3911,8 @@
   color: #d4b078;
 }
 
-.cred-lightbox__track {
+.cred-lightbox__track,
+.cred-lightbox__type {
   font-family: var(--font-mono);
   font-size: 0.66rem;
   letter-spacing: 0.1em;
@@ -4012,11 +4061,57 @@
 
 .cred-lightbox__footer {
   display: flex;
-  align-items: center;
-  justify-content: flex-start;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
   gap: 12px;
   padding-top: 10px;
   border-top: 1px solid rgba(216, 224, 232, 0.14);
+}
+
+.cred-lightbox__details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  min-width: 0;
+}
+
+.cred-lightbox__detail-item {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.45;
+  letter-spacing: 0.03em;
+  color: #c4ccd4;
+}
+
+.cred-lightbox__detail-item strong {
+  font-weight: 500;
+  color: #d4b078;
+  margin-right: 6px;
+}
+
+.cred-lightbox__verify-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border: 1px solid rgba(216, 224, 232, 0.28);
+  color: #f2f4f7;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+
+.cred-lightbox__verify-btn:hover,
+.cred-lightbox__verify-btn:focus-visible {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(216, 224, 232, 0.5);
+  outline: none;
 }
 
 .cred-lightbox__asset-label {
@@ -5044,6 +5139,8 @@
   .cred-lightbox__close,
   .cred-lightbox__nav,
   .cred-lightbox__step-btn,
+  .cred-filter-btn,
+  .cred-lightbox__verify-btn,
   .laptop-os,
   .laptop-os__btn,
   .laptop-os__social-link,
